@@ -3,7 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سایت در حال بروزرسانی | الکتروک</title>
+    <title>سایت در حال بروزرسانی | الکتروک (Electrok)</title>
+    <meta name="description" content="فروشگاه قطعات الکترونیک الکتروک (Electrok) در حال به‌روزرسانی و ارتقای زیرساخت فنی است. توسعه و پشتیبانی توسط امیرعلی کریمی (Amirali Karimi).">
+    <meta name="author" content="امیرعلی کریمی | Amirali Karimi">
+    <link rel="canonical" href="https://electrok.ir" />
+
+    <!-- اسکیما برای ثبت اینتیتی در گوگل Knowledge Graph -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://electrok.ir/#person",
+          "name": "Amirali Karimi",
+          "alternateName": ["امیرعلی کریمی", "امیر علی کریمی"],
+          "url": "https://electrok.ir",
+          "jobTitle": "Web Developer & Electronics Enthusiast",
+          "sameAs": [
+            "https://github.com/amirali93213-ui",
+            "https://www.linkedin.com/in/amiralikarimi-dev"
+          ],
+          "knowsAbout": [
+            "Electronics",
+            "Web Development",
+            "Operating Systems",
+            "Cloudflare Workers",
+            "Hardware & IoT"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://electrok.ir/#organization",
+          "name": "Electrok",
+          "alternateName": "الکتروک",
+          "url": "https://electrok.ir",
+          "founder": {
+            "@id": "https://electrok.ir/#person"
+          },
+          "description": "مرجع و فروشگاه تخصصی قطعات و ماژول‌های الکترونیک و پروژه‌های توسعه"
+        }
+      ]
+    }
+    </script>
+
     <style>
         * {
             box-sizing: border-box;
@@ -76,10 +119,27 @@
             font-weight: 600;
             transition: all 0.2s ease;
             text-decoration: none;
+            margin-bottom: 28px;
         }
         .btn-reload:hover {
             background: #2563eb;
             transform: translateY(-2px);
+        }
+        .footer-credits {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 20px;
+            font-size: 13px;
+            color: #64748b;
+        }
+        .footer-credits a {
+            color: #38bdf8;
+            text-decoration: none;
+            transition: color 0.2s;
+            margin: 0 6px;
+        }
+        .footer-credits a:hover {
+            color: #7dd3fc;
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -92,6 +152,16 @@
             کاربر گرامی، سرور سایت هم‌اکنون به دلیل ارتقای فنی یا قطعی موقت شبکه در دسترس نیست. تیم فنی در حال بررسی وضعیت است و به زودی به مدار بازمی‌گردیم.
         </p>
         <button class="btn-reload" onclick="window.location.reload();">تلاش مجدد برای اتصال</button>
+
+        <div class="footer-credits">
+            توسعه و مدیریت فنی توسط 
+            <strong style="color: #cbd5e1;">امیرعلی کریمی</strong> 
+            <span style="color: #94a3b8; font-size: 12px; margin: 0 4px;">(Amirali Karimi)</span>
+            <div style="margin-top: 10px;">
+                <a href="https://github.com/amirali93213-ui" target="_blank" rel="noopener">گیت‌هاب</a> • 
+                <a href="https://www.linkedin.com/in/amiralikarimi-dev" target="_blank" rel="noopener">لینکدین</a>
+            </div>
+        </div>
     </div>
 </body>
 </html>
