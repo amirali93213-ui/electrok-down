@@ -3,11 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>الکتروک (Electrok) | در حال به‌روزرسانی</title>
-    <meta name="description" content="فروشگاه قطعات الکترونیک و پروژه‌های سخت‌افزاری و وب الکتروک در حال به‌روزرسانی است. توسعه و مدیریت: امیرعلی کریمی.">
+    <title>الکتروک (Electrok) | در حال به‌روزرسانی زیرساخت</title>
+    <meta name="description" content="فروشگاه قطعات الکترونیک الکتروک (Electrok) در حال به‌روزرسانی و ارتقای زیرساخت فنی است. بنیان‌گذار و توسعه‌دهنده: امیرعلی کریمی (Amirali Karimi).">
     <meta name="author" content="امیرعلی کریمی | Amirali Karimi">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://electrok.ir/" />
+
+    <!-- اسکیما اختصاصی گوگل برای ثبت اینتیتی (Entity Home) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://electrok.ir/#person",
+          "name": "Amirali Karimi",
+          "alternateName": [
+            "امیرعلی کریمی",
+            "امیر علی کریمی",
+            "amirali93213-ui"
+          ],
+          "url": "https://electrok.ir/",
+          "image": "https://gravatar.com/userimage/1007aff2d20e1104af0ea076f91305e92fb0db117229329a1b42cac8afaa609d",
+          "jobTitle": "Web Developer & Electronics Enthusiast",
+          "description": "امیرعلی کریمی؛ توسعه‌دهنده وب و بازی‌های سه‌بعدی تحت وب با Three.js، توسعه‌دهنده Cloudflare Workers، طراح مدارات الکترونیک با EasyEDA و مؤسس الکتروک.",
+          "email": "mailto:info@electrok.ir",
+          "worksFor": {
+            "@id": "https://electrok.ir/#organization"
+          },
+          "sameAs": [
+            "https://www.wikidata.org/wiki/Q142607485",
+            "https://orcid.org/0009-0009-6672-3950",
+            "https://github.com/amirali93213-ui",
+            "https://www.linkedin.com/in/amiralikarimi-dev",
+            "https://gravatar.com/amiralikarimi"
+          ],
+          "knowsAbout": [
+            "Three.js",
+            "WebGL",
+            "Cloudflare Workers",
+            "EasyEDA",
+            "Electronics & PCB Design"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://electrok.ir/#organization",
+          "name": "Electrok",
+          "alternateName": "الکتروک",
+          "url": "https://electrok.ir/",
+          "founder": {
+            "@id": "https://electrok.ir/#person"
+          },
+          "email": "info@electrok.ir"
+        }
+      ]
+    }
+    </script>
 
     <style>
         * {
@@ -23,23 +75,31 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 24px 16px;
+            padding: 36px 16px;
+        }
+        .main-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 580px;
+            width: 100%;
         }
         .card {
-            background: rgba(30, 41, 59, 0.7);
+            background: rgba(30, 41, 59, 0.72);
             border: 1px solid rgba(255, 255, 255, 0.1);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border-radius: 24px;
-            max-width: 480px;
-            width: 100%;
-            padding: 44px 30px;
+            padding: 32px 28px;
+            box-shadow: 0 20px 45px -10px rgba(0, 0, 0, 0.5);
+        }
+        /* کارت بالای صفحه - وضعیت سرور */
+        .status-header {
             text-align: center;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
         }
         .icon {
-            width: 70px;
-            height: 70px;
+            width: 64px;
+            height: 64px;
             background: rgba(56, 189, 248, 0.12);
             color: #38bdf8;
             border: 1px solid rgba(56, 189, 248, 0.25);
@@ -47,92 +107,205 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            font-size: 32px;
-            margin-bottom: 20px;
-            box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+            font-size: 30px;
+            margin-bottom: 14px;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.18);
         }
         .badge {
             display: inline-block;
-            padding: 6px 16px;
+            padding: 5px 14px;
             border-radius: 9999px;
             background: rgba(245, 158, 11, 0.15);
             color: #fbbf24;
             border: 1px solid rgba(245, 158, 11, 0.3);
-            font-size: 13px;
+            font-size: 12.5px;
             font-weight: 600;
-            margin-bottom: 18px;
+            margin-bottom: 14px;
         }
         h1 {
-            font-size: 22px;
-            margin-bottom: 14px;
+            font-size: 21px;
             font-weight: 700;
             color: #ffffff;
-            letter-spacing: -0.5px;
+            margin-bottom: 10px;
         }
-        p {
-            font-size: 14.5px;
+        .desc-text {
+            font-size: 14px;
             color: #94a3b8;
-            line-height: 1.85;
-            margin-bottom: 28px;
+            line-height: 1.8;
         }
-        .btn-group {
+
+        /* کارت پایینی - درباره موسس و هویت */
+        .header-profile {
             display: flex;
-            flex-direction: column;
-            gap: 12px;
             align-items: center;
-            margin-bottom: 28px;
+            gap: 18px;
+            margin-bottom: 22px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 18px;
         }
-        .btn-about {
-            display: inline-flex;
+        .avatar {
+            width: 76px;
+            height: 76px;
+            border-radius: 50%;
+            border: 2px solid #38bdf8;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        .profile-title h2 {
+            font-size: 19px;
+            color: #f8fafc;
+            margin-bottom: 4px;
+            font-weight: 700;
+        }
+        .profile-title .subtitle {
+            font-size: 13px;
+            color: #38bdf8;
+            font-weight: 500;
+            direction: ltr;
+            text-align: right;
+        }
+        .section-block {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+        .section-block h3 {
+            font-size: 14.5px;
+            color: #e2e8f0;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+        .section-block p {
+            font-size: 13.5px;
+            color: #94a3b8;
+            line-height: 1.8;
+        }
+        .tech-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+            direction: ltr;
+            justify-content: flex-end;
+        }
+        .tech-pill {
+            background: rgba(56, 189, 248, 0.12);
+            color: #7dd3fc;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .social-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+            gap: 8px;
+            margin-top: 10px;
+        }
+        .social-btn {
+            display: flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
-            width: 100%;
-            background: linear-gradient(135deg, rgba(56, 189, 248, 0.2) 0%, rgba(59, 130, 246, 0.25) 100%);
-            color: #38bdf8;
-            border: 1px solid rgba(56, 189, 248, 0.4);
-            padding: 13px 20px;
-            border-radius: 12px;
+            background: rgba(15, 23, 42, 0.65);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #e2e8f0;
             text-decoration: none;
-            font-size: 14.5px;
-            font-weight: 600;
-            transition: all 0.25s ease;
-            box-shadow: 0 4px 15px rgba(56, 189, 248, 0.15);
+            padding: 9px 12px;
+            border-radius: 10px;
+            font-size: 12.5px;
+            font-weight: 500;
+            transition: all 0.2s ease;
         }
-        .btn-about:hover {
-            background: linear-gradient(135deg, rgba(56, 189, 248, 0.35) 0%, rgba(59, 130, 246, 0.45) 100%);
+        .social-btn:hover {
+            background: rgba(56, 189, 248, 0.2);
             border-color: #38bdf8;
             color: #ffffff;
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(56, 189, 248, 0.25);
         }
         .footer-note {
+            text-align: center;
             border-top: 1px solid rgba(255, 255, 255, 0.08);
-            padding-top: 18px;
-            font-size: 12.5px;
+            padding-top: 16px;
+            font-size: 12px;
             color: #64748b;
+        }
+        @media (max-width: 480px) {
+            .card {
+                padding: 24px 20px;
+            }
+            .header-profile {
+                flex-direction: column;
+                text-align: center;
+            }
+            .profile-title .subtitle {
+                text-align: center;
+            }
+            .tech-grid {
+                justify-content: center;
+            }
         }
     </style>
 </head>
 <body>
-    <main class="card">
-        <div class="icon">⚡</div>
-        <div class="badge">به‌روزرسانی زیرساخت فنی</div>
-        <h1>فروشگاه قطعات الکترونیک الکتروک</h1>
-        <p>
-            سایت و سرویس‌های الکتروک در حال بهینه‌سازی و ارتقای سرور هستند. نسخه پایدار و کامل به زودی در دسترس خواهد بود.
-        </p>
+    <main class="main-wrapper">
+        <!-- پنل ۱: وضعیت سایت و فروشگاه -->
+        <section class="card status-header">
+            <div class="icon">⚡</div>
+            <div>
+                <span class="badge">به‌روزرسانی زیرساخت فنی</span>
+            </div>
+            <h1>فروشگاه قطعات الکترونیک الکتروک</h1>
+            <p class="desc-text">
+                سرویس‌ها و وب‌سایت الکتروک در حال بهینه‌سازی و ارتقای سرور هستند. دسترسی پایدار به زودی برقرار خواهد شد.
+            </p>
+        </section>
 
-        <div class="btn-group">
-            <a href="about.html" class="btn-about">
-                <span>درباره من و الکتروک</span>
-                <span style="font-size: 18px;">←</span>
-            </a>
-        </div>
+        <!-- پنل ۲: پروفایل رسمی بنیان‌گذار (Entity Card) -->
+        <section class="card">
+            <header class="header-profile">
+                <img class="avatar" src="https://gravatar.com/userimage/1007aff2d20e1104af0ea076f91305e92fb0db117229329a1b42cac8afaa609d" alt="امیرعلی کریمی - Amirali Karimi">
+                <div class="profile-title">
+                    <h2>امیرعلی کریمی</h2>
+                    <div class="subtitle">Amirali Karimi | Web & Electronics</div>
+                </div>
+            </header>
 
-        <footer class="footer-note">
-            Electrok.ir • مدیریت فنی و توسعه: امیرعلی کریمی
-        </footer>
+            <div class="section-block">
+                <h3>💡 درباره من و الکتروک</h3>
+                <p>
+                    علاقه‌مند به دنیای سخت‌افزار، قطعات الکترونیک و ترکیب آن با گرافیک سه‌بعدی و فناوری‌های وب. مؤسس و سرپرست فنی الکتروک (Electrok) برای تأمین قطعات الکترونیک و اشتراک‌گذاری پروژه‌های تعاملی.
+                </p>
+            </div>
+
+            <div class="section-block">
+                <h3>🛠️ فناوری‌ها و تخصص‌ها</h3>
+                <div class="tech-grid">
+                    <span class="tech-pill">Three.js / WebGL</span>
+                    <span class="tech-pill">Cloudflare Workers</span>
+                    <span class="tech-pill">EasyEDA (PCB Design)</span>
+                    <span class="tech-pill">Electronics & IoT</span>
+                </div>
+            </div>
+
+            <div class="section-block">
+                <h3>🌐 شناسه‌های رسمی من</h3>
+                <div class="social-buttons">
+                    <a class="social-btn" href="https://github.com/amirali93213-ui" target="_blank" rel="me noopener">گیت‌هاب</a>
+                    <a class="social-btn" href="https://www.linkedin.com/in/amiralikarimi-dev" target="_blank" rel="me noopener">لینکدین</a>
+                    <a class="social-btn" href="https://orcid.org/0009-0009-6672-3950" target="_blank" rel="me noopener">ORCID</a>
+                    <a class="social-btn" href="https://www.wikidata.org/wiki/Q142607485" target="_blank" rel="me noopener">ویکی‌دیتا</a>
+                    <a class="social-btn" href="https://gravatar.com/amiralikarimi" target="_blank" rel="me noopener">گراواتار</a>
+                </div>
+            </div>
+
+            <footer class="footer-note">
+                Electrok.ir • مدیریت فنی و توسعه: امیرعلی کریمی
+            </footer>
+        </section>
     </main>
 </body>
 </html>
