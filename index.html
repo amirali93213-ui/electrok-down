@@ -3,55 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سایت در حال بروزرسانی | الکتروک (Electrok)</title>
-    <meta name="description" content="فروشگاه قطعات الکترونیک الکتروک (Electrok) در حال به‌روزرسانی و ارتقای زیرساخت فنی است. توسعه و پشتیبانی توسط امیرعلی کریمی (Amirali Karimi).">
+    <title>الکتروک (Electrok) | در حال به‌روزرسانی</title>
+    <meta name="description" content="فروشگاه قطعات الکترونیک و پروژه‌های سخت‌افزاری و وب الکتروک در حال به‌روزرسانی است. توسعه و مدیریت: امیرعلی کریمی.">
     <meta name="author" content="امیرعلی کریمی | Amirali Karimi">
-    <link rel="canonical" href="https://electrok.ir" />
-
-    <!-- اسکیما برای ثبت اینتیتی در گوگل Knowledge Graph -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "https://electrok.ir/#person",
-          "name": "Amirali Karimi",
-          "alternateName": ["امیرعلی کریمی", "امیر علی کریمی"],
-          "url": "https://electrok.ir",
-          "image": "https://gravatar.com/userimage/1007aff2d20e1104af0ea076f91305e92fb0db117229329a1b42cac8afaa609d",
-          "jobTitle": "Web Developer & Electronics Enthusiast",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q142607485",
-            "https://github.com/amirali93213-ui",
-            "https://www.linkedin.com/in/amiralikarimi-dev",
-            "https://gravatar.com/amiralikarimi",
-            "https://www.youtube.com/channel/UCULWzcKj4sv5DgJFQR-hepQ", 
-            "https://orcid.org/0009-0009-6672-3950"
-
-          ],
-          "knowsAbout": [
-            "Electronics",
-            "Web Development",
-            "Operating Systems",
-            "Cloudflare Workers",
-            "Hardware & IoT"
-          ]
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://electrok.ir/#organization",
-          "name": "Electrok",
-          "alternateName": "الکتروک",
-          "url": "https://electrok.ir",
-          "founder": {
-            "@id": "https://electrok.ir/#person"
-          },
-          "description": "مرجع و فروشگاه تخصصی قطعات و ماژول‌های الکترونیک و پروژه‌های توسعه"
-        }
-      ]
-    }
-    </script>
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://electrok.ir/" />
 
     <style>
         * {
@@ -61,114 +17,122 @@
             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, Arial, sans-serif;
         }
         body {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            background: linear-gradient(135deg, #0b1120 0%, #0f172a 50%, #1e293b 100%);
             color: #f8fafc;
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 20px;
+            padding: 24px 16px;
         }
         .card {
             background: rgba(30, 41, 59, 0.7);
             border: 1px solid rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(12px);
-            border-radius: 20px;
-            max-width: 520px;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 24px;
+            max-width: 480px;
             width: 100%;
-            padding: 40px 30px;
+            padding: 44px 30px;
             text-align: center;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
         }
         .icon {
-            width: 72px;
-            height: 72px;
-            background: rgba(245, 158, 11, 0.15);
-            color: #f59e0b;
+            width: 70px;
+            height: 70px;
+            background: rgba(56, 189, 248, 0.12);
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.25);
             border-radius: 50%;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             font-size: 32px;
-            margin-bottom: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
         }
-        h1 {
-            font-size: 24px;
-            margin-bottom: 14px;
-            font-weight: 700;
-        }
-        p {
-            font-size: 15px;
-            color: #94a3b8;
-            line-height: 1.8;
-            margin-bottom: 24px;
-        }
-        .status-badge {
+        .badge {
             display: inline-block;
             padding: 6px 16px;
             border-radius: 9999px;
-            background: rgba(239, 68, 68, 0.2);
-            color: #f87171;
+            background: rgba(245, 158, 11, 0.15);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.3);
             font-size: 13px;
             font-weight: 600;
-            margin-bottom: 24px;
+            margin-bottom: 18px;
         }
-        .btn-reload {
-            display: inline-block;
-            background: #3b82f6;
+        h1 {
+            font-size: 22px;
+            margin-bottom: 14px;
+            font-weight: 700;
             color: #ffffff;
-            border: none;
-            padding: 12px 28px;
-            border-radius: 10px;
-            cursor: pointer;
-            font-size: 14px;
-            font-weight: 600;
-            transition: all 0.2s ease;
-            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+        p {
+            font-size: 14.5px;
+            color: #94a3b8;
+            line-height: 1.85;
             margin-bottom: 28px;
         }
-        .btn-reload:hover {
-            background: #2563eb;
-            transform: translateY(-2px);
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+            margin-bottom: 28px;
         }
-        .footer-credits {
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            padding-top: 20px;
-            font-size: 13px;
-            color: #64748b;
-        }
-        .footer-credits a {
+        .btn-about {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.2) 0%, rgba(59, 130, 246, 0.25) 100%);
             color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4);
+            padding: 13px 20px;
+            border-radius: 12px;
             text-decoration: none;
-            transition: color 0.2s;
-            margin: 0 6px;
+            font-size: 14.5px;
+            font-weight: 600;
+            transition: all 0.25s ease;
+            box-shadow: 0 4px 15px rgba(56, 189, 248, 0.15);
         }
-        .footer-credits a:hover {
-            color: #7dd3fc;
-            text-decoration: underline;
+        .btn-about:hover {
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.35) 0%, rgba(59, 130, 246, 0.45) 100%);
+            border-color: #38bdf8;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(56, 189, 248, 0.25);
+        }
+        .footer-note {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 18px;
+            font-size: 12.5px;
+            color: #64748b;
         }
     </style>
 </head>
 <body>
-    <div class="card">
+    <main class="card">
         <div class="icon">⚡</div>
-        <div class="status-badge">سرور در حال بروزرسانی یا بررسی فنی</div>
-        <h1>فروشگاه الکتروک موقتاً در دسترس نیست</h1>
+        <div class="badge">به‌روزرسانی زیرساخت فنی</div>
+        <h1>فروشگاه قطعات الکترونیک الکتروک</h1>
         <p>
-            کاربر گرامی، سرور سایت هم‌اکنون به دلیل ارتقای فنی یا قطعی موقت شبکه در دسترس نیست. تیم فنی در حال بررسی وضعیت است و به زودی به مدار بازمی‌گردیم.
+            سایت و سرویس‌های الکتروک در حال بهینه‌سازی و ارتقای سرور هستند. نسخه پایدار و کامل به زودی در دسترس خواهد بود.
         </p>
-        <button class="btn-reload" onclick="window.location.reload();">تلاش مجدد برای اتصال</button>
 
-        <div class="footer-credits">
-            توسعه و مدیریت فنی توسط 
-            <strong style="color: #cbd5e1;">امیرعلی کریمی</strong> 
-            <span style="color: #94a3b8; font-size: 12px; margin: 0 4px;">(Amirali Karimi)</span>
-            <div style="margin-top: 10px;">
-                <a href="https://github.com/amirali93213-ui" target="_blank" rel="noopener">گیت‌هاب</a> • 
-                <a href="https://www.linkedin.com/in/amiralikarimi-dev" target="_blank" rel="noopener">لینکدین</a> • 
-                <a href="https://gravatar.com/amiralikarimi" target="_blank" rel="noopener">گراواتار</a>
-            </div>
+        <div class="btn-group">
+            <a href="about.html" class="btn-about">
+                <span>درباره من و الکتروک</span>
+                <span style="font-size: 18px;">←</span>
+            </a>
         </div>
-    </div>
+
+        <footer class="footer-note">
+            Electrok.ir • مدیریت فنی و توسعه: امیرعلی کریمی
+        </footer>
+    </main>
 </body>
 </html>
